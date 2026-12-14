@@ -1231,7 +1231,6 @@ pub async fn do_check_software_update() -> hbb_common::ResultType<()> {
     result
 }
 
-#[inline]
 /// User-facing product name (CMC Tech rebrand). APP_NAME stays an identifier-safe
 /// "CMCTechSupport" because install/service/pipe names require [A-Za-z0-9_-].
 pub const DISPLAY_APP_NAME: &str = "CMC Tech Support";
@@ -1241,6 +1240,7 @@ pub fn get_display_app_name() -> String {
     DISPLAY_APP_NAME.to_owned()
 }
 
+#[inline]
 pub fn get_app_name() -> String {
     hbb_common::config::APP_NAME.read().unwrap().clone()
 }
